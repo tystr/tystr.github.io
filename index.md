@@ -1,11 +1,11 @@
 ---
 layout: default
 ---
-<h1 class="center">Head of Engineering</h1>
+<h1 class="center">VP / Head of Engineering | Strategic Technology Leader</h1>
 
 # Summary
 <hr style="margin: 0 0 1rem 0">
-Tyler is a seasoned technology executive with a proven track record of delivering success through results-driven, product-focused engineering leadership. A veteran in the Ad-Tech space, Tyler has built products at scale providing real-time bidding and programmatic media capabilities, ad inventory managemement, A/B and multivariate testing, lead generation and distribution, and email/SMS/push messaging.
+Engineering leader with 15+ years of experience leading digital transformation, product engineering, and cloud modernization across high-growth technology and advertising-technology organizations. Proven track record of increasing efficiency through optimized engineering processes, increasing impact through organization around business objectives, and driving technology strategy toward measurable business impact. Combines technical depth and experience with strong organizational leadership to cultivate high-performing, product-focused engineering cultures that ship reliably.
 
 # Skills
 <hr style="margin: 0 0 1rem 0">
