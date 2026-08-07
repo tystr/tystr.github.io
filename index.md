@@ -105,7 +105,7 @@ Technologies:
 </div>
 {% include title_row.html title="Director of Software Engineering" company="What If Media Group" start="Apr 2021" end="Feb 2022" location="New York City" %}
 
-I manage multiple teams working in concert to deliver scalable solutions that support the product roadmap.
+Led multiple teams working in concert to deliver scalable solutions supporting business objectives and roadmap.
 
 Key Accomplishments
 * Launched and managed a new engineering team responsible for cross-team data pipeline and data transformation projects.
@@ -135,7 +135,7 @@ Technologies:
 </div>
 {% include title_row.html title="Senior Engineering Manager" company="What If Media Group" start="June 2020" end="Apr 2021" location="New York City" %}
 
-I run the team responsible for the applications supporting the acquisition of hundreds of thousands of users daily.
+Led the team owning the technology behind the acquisition of hundreds of thousands of users daily.
 
 Key Accomplishments:
 * Introduced agile development methodology to the organization.
@@ -165,7 +165,7 @@ Technologies:
 </div>
 {% include title_row.html title="Engineering Manager" company="Conductor" start="Apr 2019" end="June 2020" location="New York City" %}
 
-I manage a distributed engineering team responsible for test infrastructure and product delivery for over a dozen feature teams working with a polyglot technology stack.
+Led a distributed engineering team responsible for test infrastructure and product delivery for over a dozen feature teams working with a polyglot technology stack.
 
 Key Accomplishments:
 * Facilitated code quality improvements by introducing code analysis to the CI/CD pipeline for the entire engineering organization.
