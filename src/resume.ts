@@ -1,5 +1,5 @@
 // Everything on the site comes from this file: the page, the search-engine
-// data (JSON-LD) and /llms.txt. Edit it, then commit and push to publish.
+// data (JSON-LD), /llms.txt and the PDF. Edit it, then commit and push to publish.
 
 export interface Role {
   title: string;
@@ -7,7 +7,7 @@ export interface Role {
   end?: string; // YYYY-MM, leave out for a current role
   summary?: string;
   points: string[];
-  tech?: string[];
+  tech?: string[]; // most relevant first: the page and PDF show the first six
 }
 
 export interface Job {
@@ -42,7 +42,7 @@ export const about = 'Away from work, I spend time with my family, tinker with s
 
 // The next three lists are the at-a-glance panel at the top of the page.
 export const strengths = [
-  { title: 'Building and leading teams', proof: 'Ran four teams at What If Media Group, managed 15 engineers at Zeeto, and hired a team of six at Tibrio' },
+  { title: 'Building and leading teams', proof: 'Led 30 people across four teams at What If Media Group, managed 15 engineers at Zeeto, and hired a team of six at Tibrio' },
   { title: 'Building ad tech at scale', proof: 'Real-time bidding, lead generation and routing, and email at 2 billion sends a year' },
   { title: 'Modernizing platforms', proof: 'Turned a legacy monolith into services, and batch jobs into a real-time event stream' },
   { title: 'Improving how teams deliver', proof: 'Introduced agile planning, code review and CI/CD pipelines across three companies' },
@@ -50,7 +50,7 @@ export const strengths = [
 ];
 
 export const results = [
-  { figure: '112%', text: 'revenue growth from better media buying and bid logic', where: 'OTTO Quotes AI' },
+  { figure: '112%', text: 'revenue growth in nine months, helped by automated bidding', where: 'OTTO Quotes AI' },
   { figure: '52%', text: 'lower infrastructure spend', where: 'Tibrio' },
   { figure: '$3M+', text: 'annual revenue from an in-house email platform', where: 'Tibrio' },
 ];
@@ -75,9 +75,8 @@ export const jobs: Job[] = [
           'Fixed a reliability issue in a production monetization widget, cutting failed views by 25% and 95th-percentile load time by 28%.',
           'Built a multi-agent workflow that manages A/B tests from hypothesis to recorded outcome, optimizing for conversion, with a human-in-the-loop check before launch.',
           'Built multi-agent AI workflows for software development, testing and code review.',
-          'Led cross-platform gap analysis and remediation against complex business requirements.',
         ],
-        tech: ['AWS', 'Docker', 'PostgreSQL', 'MySQL', 'Supabase', 'PHP', 'Python', 'React', 'TypeScript', 'TanStack'],
+        tech: ['AWS', 'Supabase', 'PostgreSQL', 'Python', 'TypeScript', 'React', 'Docker', 'MySQL', 'PHP', 'TanStack'],
       },
     ],
   },
@@ -94,13 +93,13 @@ export const jobs: Job[] = [
         summary:
           'Led product and development of the proprietary lead generation platform, owning the roadmap for automated media buying, real-time bidding and real-time funnel testing.',
         points: [
-          'Improved programmatic media buying and bid logic, resulting in 112% revenue growth and higher conversion rates.',
+          'Led development of automated bidding in about three months, enabling media buyers to scale campaigns and helping grow revenue 112% in nine months.',
           'Cut infrastructure costs by 30% through right-sizing and strategic vendor relationships.',
-          'Grew the team by 13%, hiring key positions to increase productivity.',
+          'Led a team across frontend, backend and QA, and hired a frontend engineer and a tech support specialist.',
           'Led the technical implementation of an email and SMS remarketing program that drove millions of users back through compliant messaging.',
           'Launched a new outbound call and warm transfer product.',
         ],
-        tech: ['AWS', 'Vercel', 'PHP', 'Python', 'Node.js', 'TypeScript', 'React', 'Next.js', 'MySQL', 'Redis'],
+        tech: ['AWS', 'PHP', 'Python', 'Node.js', 'TypeScript', 'React', 'Vercel', 'Next.js', 'MySQL', 'Redis'],
       },
     ],
   },
@@ -115,14 +114,14 @@ export const jobs: Job[] = [
         start: '2022-02',
         end: '2023-03',
         summary:
-          'Ran the four teams of the Product Engineering department, planning and delivering the roadmap for first-party sites, list management and email, SMS and push messaging.',
+          'Led a 30-person department of four teams, with managers reporting to me, planning and delivering the roadmap for first-party sites, list management and email, SMS and push messaging.',
         points: [
           'Developed a senior engineer and promoted them to engineering manager.',
           'Rolled out agile practices across the department, bringing consistency to how teams planned and delivered their roadmaps.',
           'Modernized a legacy monolith into a service-oriented architecture spanning existing backend services and new microservices.',
           'Built a real-time event stream connecting disparate systems, replacing periodic batch jobs.',
         ],
-        tech: ['AWS', 'Java', 'Python', 'Ruby', 'PHP', 'Node.js', 'React', 'PostgreSQL', 'DynamoDB', 'Kafka', 'Redis', 'Snowflake', 'Docker', 'Kubernetes'],
+        tech: ['AWS', 'Java', 'Python', 'Kafka', 'Snowflake', 'Kubernetes', 'Ruby', 'PHP', 'Node.js', 'React', 'PostgreSQL', 'DynamoDB', 'Redis', 'Docker'],
       },
       {
         title: 'Director of Engineering',
@@ -133,7 +132,7 @@ export const jobs: Job[] = [
           'Built an identity service that became the single source of truth for tens of millions of users, processing millions of events daily.',
           'Maintained a high standard of code quality by tracking quality metrics and testing.',
         ],
-        tech: ['AWS', 'Java', 'Python', 'Go', 'React', 'PostgreSQL', 'MongoDB', 'DynamoDB', 'Kafka', 'Redis', 'Snowflake', 'Docker', 'Kubernetes'],
+        tech: ['AWS', 'Java', 'Python', 'Kafka', 'DynamoDB', 'Snowflake', 'Go', 'React', 'PostgreSQL', 'MongoDB', 'Redis', 'Docker', 'Kubernetes'],
       },
       {
         title: 'Senior Engineering Manager',
@@ -144,7 +143,7 @@ export const jobs: Job[] = [
           'Introduced agile development to the organization, improving the team’s ability to plan sprints and deliver milestones on time.',
           'Established monitoring and alerting around baseline performance, cutting response time to production issues and catching regressions in new releases.',
         ],
-        tech: ['AWS', 'Java', 'Python', 'Go', 'React', 'PostgreSQL', 'Snowflake', 'Redis', 'Docker', 'Kubernetes', 'Jenkins'],
+        tech: ['AWS', 'Java', 'Python', 'React', 'PostgreSQL', 'Kubernetes', 'Go', 'Snowflake', 'Redis', 'Docker', 'Jenkins'],
       },
     ],
   },
@@ -157,13 +156,13 @@ export const jobs: Job[] = [
         title: 'Engineering Manager',
         start: '2019-04',
         end: '2020-06',
-        summary: 'Led a distributed team responsible for test infrastructure and product delivery for over a dozen feature teams.',
+        summary: 'Led a distributed team of three responsible for test infrastructure and product delivery for over a dozen feature teams.',
         points: [
           'Added code analysis to the CI/CD pipeline for the entire engineering organization: 12+ feature teams and hundreds of microservices.',
           'Introduced on-demand environments to support product acceptance testing and reduce time to production.',
           'Supported the adoption of ISO 27001.',
         ],
-        tech: ['AWS', 'Java', 'Scala', 'Python', 'Go', 'TypeScript', 'React', 'MySQL', 'Docker', 'Kubernetes', 'Selenium', 'Jenkins'],
+        tech: ['AWS', 'Java', 'Docker', 'Kubernetes', 'Jenkins', 'Selenium', 'Scala', 'Python', 'Go', 'TypeScript', 'React', 'MySQL'],
       },
     ],
   },
@@ -184,7 +183,7 @@ export const jobs: Job[] = [
           'Launched a reimagined concept for one of the company’s sites, adding $50k in monthly revenue.',
           'Served as chief architect of an internal email marketing platform that sent 2 billion emails a year and drove over $3M in annual revenue.',
         ],
-        tech: ['AWS', 'PHP', 'Python', 'Node.js', 'MySQL', 'Docker', 'RabbitMQ', 'Redis', 'Elasticsearch', 'Selenium'],
+        tech: ['AWS', 'PHP', 'Python', 'Docker', 'RabbitMQ', 'Elasticsearch', 'Node.js', 'MySQL', 'Redis', 'Selenium'],
       },
     ],
   },
@@ -204,7 +203,7 @@ export const jobs: Job[] = [
           'Led development and release of a proprietary lead routing platform, lowering costs by over $60k.',
           'Established code review processes that reduced the number of defects reaching production.',
         ],
-        tech: ['AWS', 'PHP', 'Java', 'MySQL', 'MongoDB', 'Docker', 'Mesosphere DC/OS', 'RabbitMQ', 'Redis', 'Jenkins'],
+        tech: ['AWS', 'PHP', 'Java', 'MongoDB', 'Docker', 'RabbitMQ', 'MySQL', 'Mesosphere DC/OS', 'Redis', 'Jenkins'],
       },
       {
         title: 'Senior Software Engineer',
@@ -216,7 +215,7 @@ export const jobs: Job[] = [
           'Built CI/CD pipelines and automated deployments, reducing the time and effort to release.',
           'Took over provisioning and management of the AWS infrastructure.',
         ],
-        tech: ['AWS', 'PHP', 'Symfony', 'MongoDB', 'MySQL', 'Behat', 'Selenium', 'RabbitMQ', 'Redis', 'Jenkins'],
+        tech: ['AWS', 'PHP', 'Symfony', 'MongoDB', 'RabbitMQ', 'Jenkins', 'MySQL', 'Behat', 'Selenium', 'Redis'],
       },
     ],
   },
@@ -235,7 +234,7 @@ export const jobs: Job[] = [
           'Administered the Windows and Linux servers behind more than a dozen client-facing websites.',
           'Gathered requirements and planned software projects tailored to each client.',
         ],
-        tech: ['PHP', 'Linux', 'Apache', 'IIS', 'MySQL', 'MSSQL', 'VMware ESXi'],
+        tech: ['PHP', 'MySQL', 'MSSQL', 'Linux', 'Apache', 'IIS', 'VMware ESXi'],
       },
     ],
   },

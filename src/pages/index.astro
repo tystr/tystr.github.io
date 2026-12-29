@@ -28,6 +28,7 @@ const companies = jobs.map((job) => {
     <nav aria-label="Contact and profiles">
       <a href={`mailto:${person.email}`}>{person.email}</a>
       {person.links.map((link) => <a href={link.url} target="_blank" rel="me noopener">{link.label}</a>)}
+      <a href="/tyler-stroud-resume.pdf" download>Download resume (PDF)</a>
     </nav>
   </header>
 
@@ -79,7 +80,7 @@ const companies = jobs.map((job) => {
                 </h4>
                 {role.summary && <p>{role.summary}</p>}
                 <ul>{role.points.map((point) => <li>{point}</li>)}</ul>
-                {role.tech && <p class="tech">{role.tech.join(', ')}</p>}
+                {role.tech && <p class="tech">{role.tech.slice(0, 6).join(', ')}</p>}
               </div>
             ))}
           </div>
