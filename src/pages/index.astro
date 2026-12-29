@@ -27,7 +27,7 @@ const companies = jobs.map((job) => {
     </div>
     <nav aria-label="Contact and profiles">
       <a href={`mailto:${person.email}`}>{person.email}</a>
-      {person.links.map((link) => <a href={link.url} rel="me">{link.label}</a>)}
+      {person.links.map((link) => <a href={link.url} target="_blank" rel="me noopener">{link.label}</a>)}
     </nav>
   </header>
 
