@@ -31,7 +31,7 @@ export const GET: APIRoute = () => {
         '',
         ...(role.summary ? [role.summary, ''] : []),
         ...role.points.map((point) => `- ${point}`),
-        `- Technologies: ${role.tech.join(', ')}`,
+        ...(role.tech ? [`- Technologies: ${role.tech.join(', ')}`] : []),
         '',
       ]),
     ),

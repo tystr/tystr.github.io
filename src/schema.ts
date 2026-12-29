@@ -2,7 +2,7 @@
 import { education, jobs, person, skills, stack, updated } from './resume';
 
 export function buildSchema(site: string) {
-  const roles = jobs.flatMap((job) => job.roles.map((role) => ({ job, role })));
+  const roles = jobs.filter((job) => !job.confidential).flatMap((job) => job.roles.map((role) => ({ job, role })));
   const organization = (job: (typeof jobs)[number]) => ({ '@type': 'Organization', name: job.company, url: job.url });
   const current = roles.filter(({ role }) => !role.end);
 

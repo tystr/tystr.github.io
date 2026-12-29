@@ -7,13 +7,14 @@ export interface Role {
   end?: string; // YYYY-MM, leave out for a current role
   summary?: string;
   points: string[];
-  tech: string[];
+  tech?: string[];
 }
 
 export interface Job {
   company: string;
+  confidential?: boolean; // keeps a placeholder name out of the search-engine data
   url?: string;
-  location: string;
+  location?: string;
   about?: string;
   roles: Role[]; // newest first
 }
@@ -45,6 +46,7 @@ export const strengths = [
   { title: 'Building ad tech at scale', proof: 'Real-time bidding, lead generation and routing, and email at 2 billion sends a year' },
   { title: 'Modernizing platforms', proof: 'Turned a legacy monolith into services, and batch jobs into a real-time event stream' },
   { title: 'Improving how teams deliver', proof: 'Introduced agile planning, code review and CI/CD pipelines across three companies' },
+  { title: 'AI-enabled engineering', proof: 'Building agentic workflows that improve how software is planned, developed, tested and delivered' },
 ];
 
 export const results = [
@@ -60,6 +62,24 @@ export const stack = [
 ];
 
 export const jobs: Job[] = [
+  {
+    company: 'Confidential Company',
+    confidential: true,
+    about: 'User acquisition and lead generation.',
+    roles: [
+      {
+        title: 'Independent Contractor',
+        start: '2026-11',
+        points: [
+          'Built multi-agent AI workflows for software development, testing and code review.',
+          'Led cross-platform gap analysis and remediation against complex business requirements.',
+          'Integrated AI agents with business applications and data sources using MCP.',
+          'Used AI to analyze conversion funnels, lead quality and A/B experiments.',
+          'Automated engineering workflows while retaining human approval and independent verification.',
+        ],
+      },
+    ],
+  },
   {
     company: 'OTTO Quotes AI',
     url: 'https://ottoquotes.ai',
@@ -228,6 +248,10 @@ export const skills = [
   {
     group: 'Engineering',
     items: ['Software architecture', 'distributed systems', 'service-oriented architecture and microservices', 'CI/CD pipelines', 'object-oriented programming'],
+  },
+  {
+    group: 'AI',
+    items: ['Claude', 'Codex', 'agent orchestration', 'Model Context Protocol (MCP)', 'context engineering', 'AI-assisted SDLC'],
   },
   {
     group: 'Ad tech',

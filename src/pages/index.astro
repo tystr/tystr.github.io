@@ -67,7 +67,7 @@ const companies = jobs.map((job) => {
         <article id={job.id}>
           <div class="company">
             <h3>{job.url ? <a href={job.url}>{job.company}</a> : job.company}</h3>
-            <p>{job.location}</p>
+            {job.location && <p>{job.location}</p>}
             {job.about && <p>{job.about}</p>}
           </div>
           <div>
@@ -79,7 +79,7 @@ const companies = jobs.map((job) => {
                 </h4>
                 {role.summary && <p>{role.summary}</p>}
                 <ul>{role.points.map((point) => <li>{point}</li>)}</ul>
-                <p class="tech">{role.tech.join(', ')}</p>
+                {role.tech && <p class="tech">{role.tech.join(', ')}</p>}
               </div>
             ))}
           </div>

@@ -1,18 +1,18 @@
 :root {
   color-scheme: light dark;
-  --bg: #fff;
-  --ink: #241a24;
-  --muted: #685c68;
-  --rule: #d9d2d9;
-  --accent: #8a1c55;
+  --bg: #f4f6f9;
+  --ink: #12233d;
+  --muted: #50607a;
+  --rule: #cdd5e0;
+  --accent: #1b4b8f;
 }
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #1a151a;
-    --ink: #f1eaf0;
-    --muted: #b8aab6;
-    --rule: #3d333c;
-    --accent: #f2a0c8;
+    --bg: #0e1a2d;
+    --ink: #e8eef7;
+    --muted: #a3b2c9;
+    --rule: #2a3b55;
+    --accent: #8dbdf5;
   }
 }
 
@@ -81,14 +81,14 @@ h4 span { color: var(--muted); font-size: 1rem; font-weight: 400; }
   .board section:last-child { padding-right: 0; }
   .board section + section { border-top: 0; border-left: 1px solid var(--rule); }
   .stack { grid-template-columns: 0.8fr 1.4fr 1.3fr 1.3fr; }
-  .skills { grid-template-columns: repeat(3, 1fr); }
+  .skills { grid-template-columns: repeat(4, 1fr); }
   article { grid-template-columns: 16rem 1fr; }
 }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 
 /* Printing the page (or saving it as a PDF) gives a clean paper resume. */
 @media print {
-  :root { color-scheme: light; --bg: #fff; --ink: #000; --muted: #444; --rule: #bbb; --accent: #6d1643; }
+  :root { color-scheme: light; --bg: #fff; --ink: #000; --muted: #444; --rule: #bbb; --accent: #1b4b8f; }
   @page { margin: 1.4cm; }
   body { width: 100%; padding: 0; font-size: 9pt; line-height: 1.38; }
   h1 { font-size: 20pt; }
@@ -107,7 +107,7 @@ h4 span { color: var(--muted); font-size: 1rem; font-weight: 400; }
   .board li + li, .board .jobs li + li { margin-top: 0.3rem; }
   .results strong { font-size: 17pt; }
   .stack { grid-template-columns: 0.8fr 1.4fr 1.3fr 1.3fr; gap: 1rem; padding-block: 0.5rem; }
-  .skills { grid-template-columns: repeat(3, 1fr); gap: 1rem; padding-top: 0.5rem; }
+  .skills { grid-template-columns: repeat(4, 1fr); gap: 1rem; padding-top: 0.5rem; }
   .detail { margin-top: 1rem; }
   article { grid-template-columns: 8.5rem 1fr; gap: 1rem; padding-block: 0.625rem; }
   .role { break-inside: avoid; }
