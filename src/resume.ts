@@ -72,7 +72,7 @@ export const jobs: Job[] = [
         title: 'Independent Contractor',
         start: '2026-11',
         points: [
-          'Fixed a reliability issue in a production monetization widget, cutting failed views by 25% and 95th-percentile load time by 28%.',
+          'Optimized the speed and reliability of a production monetization widget, cutting failed views by 25% and 95th-percentile load time by 28%.',
           'Built a multi-agent workflow that manages A/B tests from hypothesis to recorded outcome, optimizing for conversion, with a human-in-the-loop check before launch.',
           'Built multi-agent AI workflows for software development, testing and code review.',
         ],
