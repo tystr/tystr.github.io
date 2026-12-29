@@ -28,7 +28,7 @@ export const person = {
   description:
     'Tyler Stroud is a VP-level engineering leader in Columbus, Ohio, with 15+ years in software, ad tech and cloud modernization.',
   intro:
-    'I lead engineering teams that build ad tech at scale. I’ve been VP of Engineering at three companies, led a 30-person department, and led the design of an email platform that drove over $3M a year.',
+    'I lead engineering teams that build ad tech at scale. I’ve been VP of Engineering at three companies, led a 30-person department, and designed an email platform that drove over $3M a year.',
   city: 'Columbus',
   region: 'OH',
   email: 'tyler@tylerstroud.com',
@@ -95,7 +95,7 @@ export const jobs: Job[] = [
         points: [
           'Led development of automated bidding in about three months, enabling media buyers to scale campaigns and helping grow revenue 112% in nine months.',
           'Cut infrastructure costs by 30% through right-sizing and strategic vendor relationships.',
-          'Led a team across frontend, backend and QA, growing it from 12 to 14 with the hire of a frontend engineer and a tech support specialist.',
+          'Led the entire engineering organization across frontend, backend and QA, growing it from 12 to 14 with the hire of a frontend engineer and a tech support specialist.',
           'Led the technical implementation of an email and SMS remarketing program that drove millions of users back through compliant messaging.',
           'Launched a new outbound call and warm transfer product.',
         ],
