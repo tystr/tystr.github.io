@@ -267,7 +267,8 @@ export const education = {
 };
 
 export function formatMonth(value?: string): string {
-  if (!value) return 'Present';
+  if (value === undefined) return 'Present';
+  if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(value)) throw new Error(`"${value}" in src/resume.ts is not a date in the form YYYY-MM.`);
   const [year, month] = value.split('-').map(Number);
   return new Date(Date.UTC(year, month - 1)).toLocaleDateString('en-US', {
     month: 'short',

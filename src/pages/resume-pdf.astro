@@ -5,6 +5,9 @@ import font from '../fonts/public-sans.woff2?inline';
 import { education, formatMonth, jobs, person, results, skills, stack, strengths } from '../resume';
 
 const fontFace = `@font-face{font-family:"Public Sans";src:url(${font}) format("woff2");font-weight:100 900}`;
+// Keeps hyphenated words on one line, so text extracted from the PDF keeps its hyphens.
+const keep = (text: string) =>
+  text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\S+-\S+/g, '<span class="word">$&</span>');
 const bare = (url: string) => url.replace(/^https:\/\/(www\.)?|\/$/g, '');
 ---
 
@@ -28,6 +31,7 @@ const bare = (url: string) => url.replace(/^https:\/\/(www\.)?|\/$/g, '');
       .intro { margin-top: 4pt; }
       .role { margin-top: 6pt; break-inside: avoid; }
       .role:first-of-type { margin-top: 0; }
+      .word { white-space: nowrap; }
       .meta { color: #444; }
     </style>
   </head>
@@ -38,26 +42,26 @@ const bare = (url: string) => url.replace(/^https:\/\/(www\.)?|\/$/g, '');
       <a href={`mailto:${person.email}`}>{person.email}</a>
       {[Astro.site!.href, ...person.links.map((link) => link.url)].map((url) => <Fragment>{' | '}<a href={url}>{bare(url)}</a></Fragment>)}
     </p>
-    <p class="intro">{person.intro}</p>
+    <p class="intro" set:html={keep(person.intro)} />
 
     <h2>What I do best</h2>
-    <ul>{strengths.map((item) => <li><strong>{item.title}:</strong> {item.proof}</li>)}</ul>
+    <ul>{strengths.map((item) => <li><strong>{item.title}:</strong> <Fragment set:html={keep(item.proof)} /></li>)}</ul>
 
     <h2>Results</h2>
-    <ul>{results.map((item) => <li><strong>{item.figure}</strong> {item.text}, {item.where}</li>)}</ul>
+    <ul>{results.map((item) => <li><strong>{item.figure}</strong> <Fragment set:html={keep(item.text)} />, {item.where}</li>)}</ul>
 
     <h2>Experience</h2>
     {jobs.flatMap((job) => job.roles.map((role) => (
       <div class="role">
         <h3><strong>{role.title}, {job.company}</strong>{' '}<span class="meta">{job.location && `${job.location} | `}{formatMonth(role.start)} to {formatMonth(role.end)}</span></h3>
-        {role.summary && <p>{role.summary}</p>}
-        <ul>{role.points.map((point) => <li>{point}</li>)}</ul>
+        {role.summary && <p set:html={keep(role.summary)} />}
+        <ul>{role.points.map((point) => <li set:html={keep(point)} />)}</ul>
         {role.tech && <p class="meta">{role.tech.slice(0, 6).join(', ')}</p>}
       </div>
     )))}
 
     <h2>Skills</h2>
-    {[...skills, ...stack].map((group) => <p><strong>{group.group}:</strong> {group.items.join(', ')}</p>)}
+    {[...skills, ...stack].map((group) => <p><strong>{group.group}:</strong> <Fragment set:html={keep(group.items.join(', '))} /></p>)}
 
     <h2>Education</h2>
     <p>{education.degree}, {education.school}, {education.year}</p>

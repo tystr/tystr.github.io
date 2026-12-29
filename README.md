@@ -16,7 +16,8 @@ npm install
 npm run dev
 ```
 
-`npm run build` also makes the PDF, which needs Chrome or Edge installed. The PDF should stay at two pages; the build warns if it doesn't.
+`npm run build` also makes the PDF, which needs Chrome, Edge or Chromium installed. It shrinks the text slightly if needed to stay at two pages, and stops if that isn't enough.
+The download link doesn't work under `npm run dev`. To check the PDF, run `npm run build`, then `npm run preview`.
 
 ## Files
 

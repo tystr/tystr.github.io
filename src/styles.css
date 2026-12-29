@@ -117,4 +117,5 @@ h4 span { color: var(--muted); font-size: 1rem; font-weight: 400; }
   .about { margin-top: 0.75rem; }
   a { text-decoration: none; }
   nav a[download] { display: none; }
+  nav a[rel~="me"]::after { content: " (" attr(href) ")"; font-weight: 400; }
 }

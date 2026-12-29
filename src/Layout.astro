@@ -22,6 +22,7 @@ const fontFace = `@font-face{font-family:"Public Sans";src:url(${font}) format("
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={Astro.site} />}
     <link rel="preload" href={font} as="font" type="font/woff2" crossorigin />
     <style is:inline set:html={fontFace} />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="color-scheme" content="light dark" />

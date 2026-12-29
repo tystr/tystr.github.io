@@ -6,11 +6,12 @@ import { buildSchema } from '../schema';
 const companies = jobs.map((job) => {
   const latest = job.roles[0];
   const first = job.roles[job.roles.length - 1];
+  const [from, to] = [first.start.slice(0, 4), latest.end ? latest.end.slice(0, 4) : 'now'];
   return {
     ...job,
-    id: job.company.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+    id: `${job.company} ${first.start}`.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
     path: latest === first ? latest.title : `${first.title} to ${latest.title}`,
-    years: `${first.start.slice(0, 4)}–${latest.end ? latest.end.slice(0, 4) : 'now'}`,
+    years: from === to ? from : `${from}–${to}`,
   };
 });
 ---
