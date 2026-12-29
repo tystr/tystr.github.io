@@ -29,6 +29,7 @@ export const GET: APIRoute = () => {
       job.roles.flatMap((role) => [
         `### ${role.title}, ${job.company} (${formatMonth(role.start)} to ${formatMonth(role.end)})`,
         '',
+        ...(job.location || job.about ? [[job.location, job.about].filter(Boolean).join('. '), ''] : []),
         ...(role.summary ? [role.summary, ''] : []),
         ...role.points.map((point) => `- ${point}`),
         ...(role.tech ? [`- Technologies: ${role.tech.join(', ')}`] : []),
