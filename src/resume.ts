@@ -65,6 +65,7 @@ export const jobs: Job[] = [
   {
     company: 'Confidential Company',
     confidential: true,
+    location: 'Remote',
     about: 'User acquisition and lead generation.',
     roles: [
       {
