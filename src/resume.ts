@@ -95,7 +95,7 @@ export const jobs: Job[] = [
         points: [
           'Led development of automated bidding in about three months, enabling media buyers to scale campaigns and helping grow revenue 112% in nine months.',
           'Cut infrastructure costs by 30% through right-sizing and strategic vendor relationships.',
-          'Led a team across frontend, backend and QA, and hired a frontend engineer and a tech support specialist.',
+          'Led a team across frontend, backend and QA, growing it from 12 to 14 with the hire of a frontend engineer and a tech support specialist.',
           'Led the technical implementation of an email and SMS remarketing program that drove millions of users back through compliant messaging.',
           'Launched a new outbound call and warm transfer product.',
         ],
