@@ -1,0 +1,96 @@
+---
+import Layout from '../Layout.astro';
+import { about, education, formatMonth, jobs, person, results, skills, stack, strengths } from '../resume';
+import { buildSchema } from '../schema';
+
+const companies = jobs.map((job) => {
+  const latest = job.roles[0];
+  const first = job.roles[job.roles.length - 1];
+  return {
+    ...job,
+    id: job.company.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
+    path: latest === first ? latest.title : `${first.title} to ${latest.title}`,
+    years: `${first.start.slice(0, 4)}–${latest.end ? latest.end.slice(0, 4) : 'now'}`,
+  };
+});
+---
+
+<Layout
+  title={`${person.name} | ${person.headline}, ${person.city}, ${person.region}`}
+  description={person.description}
+  schema={buildSchema(Astro.site!.href)}
+>
+  <header>
+    <div>
+      <h1>{person.name}</h1>
+      <p>{person.headline}, {person.city}, {person.region}</p>
+    </div>
+    <nav aria-label="Contact and profiles">
+      <a href={`mailto:${person.email}`}>{person.email}</a>
+      {person.links.map((link) => <a href={link.url} rel="me">{link.label}</a>)}
+    </nav>
+  </header>
+
+  <main>
+    <p class="lead">{person.intro}</p>
+
+    <div class="board">
+      <section>
+        <h2>Where I’ve worked</h2>
+        <ul class="jobs">
+          {companies.map((job) => (
+            <li>
+              <a href={`#${job.id}`}><strong>{job.company}</strong>{' '}<span>{job.path}</span></a>
+              <span class="years">{job.years}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+      <section>
+        <h2>What I do best</h2>
+        <ul>{strengths.map((item) => <li><strong>{item.title}</strong>{' '}<span>{item.proof}</span></li>)}</ul>
+      </section>
+      <section>
+        <h2>Results</h2>
+        <ul class="results">{results.map((item) => <li><strong>{item.figure}</strong>{' '}<span>{item.text}, {item.where}</span></li>)}</ul>
+      </section>
+    </div>
+
+    <dl class="stack">
+      {stack.map((group) => <div><dt>{group.group}</dt><dd>{group.items.join(', ')}</dd></div>)}
+      <div><dt>Education</dt><dd>{education.degree}, {education.school}, {education.year}</dd></div>
+    </dl>
+
+    <section class="detail">
+      <h2>Experience in detail</h2>
+      {companies.map((job) => (
+        <article id={job.id}>
+          <div class="company">
+            <h3>{job.url ? <a href={job.url}>{job.company}</a> : job.company}</h3>
+            <p>{job.location}</p>
+            {job.about && <p>{job.about}</p>}
+          </div>
+          <div>
+            {job.roles.map((role) => (
+              <div class="role">
+                <h4>
+                  {role.title}{' '}
+                  <span><time datetime={role.start}>{formatMonth(role.start)}</time> to {role.end ? <time datetime={role.end}>{formatMonth(role.end)}</time> : 'Present'}</span>
+                </h4>
+                {role.summary && <p>{role.summary}</p>}
+                <ul>{role.points.map((point) => <li>{point}</li>)}</ul>
+                <p class="tech">{role.tech.join(', ')}</p>
+              </div>
+            ))}
+          </div>
+        </article>
+      ))}
+    </section>
+
+    <section class="detail">
+      <h2>Skills</h2>
+      <dl class="skills">{skills.map((skill) => <div><dt>{skill.group}</dt><dd>{skill.items.join(', ')}</dd></div>)}</dl>
+      <p class="about">{about}</p>
+    </section>
+  </main>
+</Layout>

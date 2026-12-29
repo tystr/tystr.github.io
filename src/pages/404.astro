@@ -1,0 +1,11 @@
+---
+import Layout from '../Layout.astro';
+import { person } from '../resume';
+---
+
+<Layout title={`Page not found | ${person.name}`} description="This page does not exist." noindex>
+  <main>
+    <h1>Page not found</h1>
+    <p class="lead">The blog that used to be here has been retired. My resume and contact details are on the <a href="/">home page</a>.</p>
+  </main>
+</Layout>
