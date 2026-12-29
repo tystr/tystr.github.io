@@ -28,7 +28,7 @@ export const person = {
   description:
     'Tyler Stroud is a VP-level engineering leader in Columbus, Ohio, with 15+ years in software, ad tech and cloud modernization.',
   intro:
-    'I lead engineering teams that build ad tech at scale. I’ve been VP of Engineering at three companies, with 15+ years in software.',
+    'I lead engineering teams that build ad tech at scale. I’ve been VP of Engineering at three companies, run a 30-person department, and led the design of an email platform that drove over $3M a year.',
   city: 'Columbus',
   region: 'OH',
   email: 'tyler@tylerstroud.com',
@@ -44,7 +44,7 @@ export const about = 'Away from work, I spend time with my family, tinker with s
 export const strengths = [
   { title: 'Building and leading teams', proof: 'Led 30 people across four teams at What If Media Group, managed 15 engineers at Zeeto, and hired a team of six at Tibrio' },
   { title: 'Building ad tech at scale', proof: 'Real-time bidding, lead generation and routing, and email at 2 billion sends a year' },
-  { title: 'Modernizing platforms', proof: 'Turned a legacy monolith into services, and batch jobs into a real-time event stream' },
+  { title: 'Modernizing platforms', proof: 'Split a legacy monolith into services that teams own end to end, and turned batch jobs into a real-time event stream' },
   { title: 'Improving how teams deliver', proof: 'Introduced agile planning, code review and CI/CD pipelines across three companies' },
   { title: 'AI-enabled engineering', proof: 'Building agentic workflows that improve how software is planned, developed, tested and delivered' },
 ];
@@ -114,11 +114,11 @@ export const jobs: Job[] = [
         start: '2022-02',
         end: '2023-03',
         summary:
-          'Led a 30-person department of four teams, with managers reporting to me, planning and delivering the roadmap for first-party sites, list management and email, SMS and push messaging.',
+          'Led a 30-person department of four teams, three through their managers and one directly. Planned and delivered the roadmap for first-party sites, list management and email, SMS and push messaging.',
         points: [
           'Developed a senior engineer and promoted them to engineering manager.',
           'Rolled out agile practices across the department, bringing consistency to how teams planned and delivered their roadmaps.',
-          'Modernized a legacy monolith into a service-oriented architecture spanning existing backend services and new microservices.',
+          'Broke up a legacy monolith into services, rebuilding slow areas for performance and giving teams their own vertical slices to develop and release independently.',
           'Built a real-time event stream connecting disparate systems, replacing periodic batch jobs.',
         ],
         tech: ['AWS', 'Java', 'Python', 'Kafka', 'Snowflake', 'Kubernetes', 'Ruby', 'PHP', 'Node.js', 'React', 'PostgreSQL', 'DynamoDB', 'Redis', 'Docker'],
@@ -128,8 +128,8 @@ export const jobs: Job[] = [
         start: '2021-04',
         end: '2022-02',
         points: [
-          'Formed and led a team responsible for cross-team data pipeline and data transformation projects.',
-          'Built an identity service that became the single source of truth for tens of millions of users, processing millions of events daily.',
+          'Restructured engineering to create a dedicated team for cross-department data engineering, and led it directly.',
+          'Built an identity service to unify user data fragmented across separate systems, creating a single source of truth for tens of millions of users and processing millions of events daily.',
           'Maintained a high standard of code quality by tracking quality metrics and testing.',
         ],
         tech: ['AWS', 'Java', 'Python', 'Kafka', 'DynamoDB', 'Snowflake', 'Go', 'React', 'PostgreSQL', 'MongoDB', 'Redis', 'Docker', 'Kubernetes'],
