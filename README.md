@@ -7,7 +7,7 @@ A one-page resume built with [Astro](https://astro.build). It ships as plain HTM
 Edit `src/resume.ts`, change the `updated` date, and push to `main`. GitHub Actions builds and publishes the site.
 You can also edit that file directly on github.com.
 
-The page, the structured data for search engines, `sitemap.xml`, `llms.txt` and the PDF are all generated from it.
+The page, the structured data for search engines, `sitemap.xml`, `llms.txt`, and the PDF are all generated from it.
 
 ## Run it locally
 
@@ -16,7 +16,7 @@ npm install
 npm run dev
 ```
 
-`npm run build` also makes the PDF, which needs Chrome, Edge or Chromium installed. It shrinks the text slightly if needed to stay at two pages, and stops if that isn't enough.
+`npm run build` also makes the PDF, which needs Chrome, Edge, or Chromium installed. It shrinks the text slightly if needed to stay at two pages, and stops if that isn't enough.
 The download link doesn't work under `npm run dev`. To check the PDF, run `npm run build`, then `npm run preview`.
 
 ## Files

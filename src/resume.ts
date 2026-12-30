@@ -19,14 +19,14 @@ export interface Job {
   roles: Role[]; // newest first
 }
 
-export const updated = '2026-12-29'; // change whenever you edit the content
+export const updated = '2026-12-30'; // change whenever you edit the content
 
 export const person = {
   name: 'Tyler Stroud',
   headline: 'VP / Head of Engineering',
   // Shown in search results. Keep it under about 160 characters.
   description:
-    'Tyler Stroud is a VP-level engineering leader in Columbus, Ohio, with 15+ years in software, ad tech and cloud modernization.',
+    'Tyler Stroud is a VP-level engineering leader in Columbus, Ohio, with 15+ years in software, ad tech, and cloud modernization.',
   intro:
     'I lead engineering teams that build ad tech at scale. I’ve been VP of Engineering at three companies, led a 30-person department, and designed an email platform that drove over $3M a year.',
   city: 'Columbus',
@@ -45,8 +45,8 @@ export const strengths = [
   { title: 'Building and leading teams', proof: 'Led 30 people across four teams at What If Media Group, managed 15 engineers at Zeeto, and hired a team of six at Tibrio' },
   { title: 'Building ad tech at scale', proof: 'Real-time bidding, lead generation and routing, and email at 2 billion sends a year' },
   { title: 'Modernizing platforms', proof: 'Split a legacy monolith into services that teams own end to end, and turned batch jobs into a real-time event stream' },
-  { title: 'Improving how teams deliver', proof: 'Introduced agile planning, code review and CI/CD pipelines across three companies' },
-  { title: 'AI-enabled engineering', proof: 'Building agentic workflows that improve how software is planned, developed, tested and delivered' },
+  { title: 'Improving how teams deliver', proof: 'Introduced agile planning, code review, and CI/CD pipelines across three companies' },
+  { title: 'AI-enabled engineering', proof: 'Building agentic workflows that improve how software is planned, developed, tested, and delivered' },
 ];
 
 export const results = [
@@ -74,7 +74,7 @@ export const jobs: Job[] = [
         points: [
           'Optimized the speed and reliability of a production monetization widget, cutting failed views by 25% and 95th-percentile load time by 28%.',
           'Built a multi-agent workflow that manages A/B tests from hypothesis to recorded outcome, optimizing for conversion, with a human-in-the-loop check before launch.',
-          'Built multi-agent AI workflows for software development, testing and code review.',
+          'Built multi-agent AI workflows for software development, testing, and code review.',
         ],
         tech: ['AWS', 'Supabase', 'PostgreSQL', 'Python', 'TypeScript', 'React', 'Docker', 'MySQL', 'PHP', 'TanStack'],
       },
@@ -84,18 +84,18 @@ export const jobs: Job[] = [
     company: 'OTTO Quotes AI',
     url: 'https://ottoquotes.ai',
     location: 'Miami, FL (Remote)',
-    about: 'Digital broker for auto, home and pet insurance.',
+    about: 'Digital broker for auto, home, and pet insurance.',
     roles: [
       {
         title: 'VP of Engineering',
         start: '2023-09',
         end: '2025-05',
         summary:
-          'Led product and development of the proprietary lead generation platform, owning the roadmap for automated media buying, real-time bidding and real-time funnel testing.',
+          'Led product and development of the proprietary lead generation platform, owning the roadmap for automated media buying, real-time bidding, and real-time funnel testing.',
         points: [
           'Led development of automated bidding in about three months, enabling media buyers to scale campaigns and helping grow revenue 112% in nine months.',
           'Cut infrastructure costs by 30% through right-sizing and strategic vendor relationships.',
-          'Led the entire engineering organization across frontend, backend and QA, growing it from 12 to 14 with the hire of a frontend engineer and a tech support specialist.',
+          'Led the entire engineering organization across frontend, backend, and QA, growing it from 12 to 14 with the hire of a frontend engineer and a tech support specialist.',
           'Led the technical implementation of an email and SMS remarketing program that drove millions of users back through compliant messaging.',
           'Launched a new outbound call and warm transfer product.',
         ],
@@ -114,9 +114,9 @@ export const jobs: Job[] = [
         start: '2022-02',
         end: '2023-03',
         summary:
-          'Led a 30-person department of four teams, three through their managers and one directly. Planned and delivered the roadmap for first-party sites, list management and email, SMS and push messaging.',
+          'Led a 30-person department of four teams, three through their managers and one directly. Planned and delivered the roadmap for first-party sites, list management, and email, SMS, and push messaging.',
         points: [
-          'Developed a senior engineer and promoted them to engineering manager.',
+          'Mentored a senior engineer and promoted them to engineering manager.',
           'Rolled out agile practices across the department, bringing consistency to how teams planned and delivered their roadmaps.',
           'Broke up a legacy monolith into services, rebuilding slow areas for performance and giving teams their own vertical slices to develop and release independently.',
           'Built a real-time event stream connecting disparate systems, replacing periodic batch jobs.',
@@ -156,7 +156,7 @@ export const jobs: Job[] = [
         title: 'Engineering Manager',
         start: '2019-04',
         end: '2020-06',
-        summary: 'Led a distributed team of three responsible for test infrastructure and product delivery for over a dozen feature teams.',
+        summary: 'Led a distributed team of 4 responsible for test infrastructure and product delivery for over a dozen feature teams.',
         points: [
           'Added code analysis to the CI/CD pipeline for the entire engineering organization: 12+ feature teams and hundreds of microservices.',
           'Introduced on-demand environments to support product acceptance testing and reduce time to production.',
@@ -178,8 +178,8 @@ export const jobs: Job[] = [
         summary:
           'Recruited to build and grow engineering and technology operations. Hired a lean team of six and set the product and technology roadmap with the CPO.',
         points: [
-          'Established a culture of product-focused engineering, with code review, QA processes and a CI/CD pipeline.',
-          'Reduced infrastructure spend by 52% through capacity planning, right-sizing and autoscaling.',
+          'Established a culture of product-focused engineering, with code review, QA processes, and a CI/CD pipeline.',
+          'Reduced infrastructure spend by 52% through capacity planning, right-sizing, and autoscaling.',
           'Launched a reimagined concept for one of the company’s sites, adding $50k in monthly revenue.',
           'Served as chief architect of an internal email marketing platform that sent 2 billion emails a year and drove over $3M in annual revenue.',
         ],
@@ -211,7 +211,7 @@ export const jobs: Job[] = [
         end: '2015-07',
         summary: 'Joined as the second technical hire to redevelop the core data monetization platform.',
         points: [
-          'Introduced unit testing, functional testing and TDD, resulting in fewer bugs in production.',
+          'Introduced unit testing, functional testing, and TDD, resulting in fewer bugs in production.',
           'Built CI/CD pipelines and automated deployments, reducing the time and effort to release.',
           'Took over provisioning and management of the AWS infrastructure.',
         ],
