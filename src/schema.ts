@@ -14,7 +14,8 @@ export function buildSchema(site: string) {
     url: site,
     name: `${person.name}, ${person.headline}`,
     inLanguage: 'en-US',
-    dateModified: updated,
+    // Google requires a time and timezone here, not just a date.
+    dateModified: `${updated}T00:00:00-05:00`,
     mainEntity: {
       '@type': 'Person',
       '@id': `${site}#person`,
